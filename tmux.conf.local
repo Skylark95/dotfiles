@@ -417,6 +417,11 @@ set -sg escape-time 0
 # Enable focus events for Vim plugins
 set -g focus-events on
 
+# Claude Code: Shift+Enter newlines and desktop notifications inside tmux
+set -g allow-passthrough on
+set -s extended-keys on
+set -as terminal-features 'xterm*:extkeys'
+
 # Start window/pane numbering at 1 instead of 0
 set -g base-index 1
 setw -g pane-base-index 1
